@@ -1,0 +1,13 @@
+# Ignore compiled files
+*.class
+
+# Ignore Eclipse project files
+.classpath
+.project
+.settings/
+
+# Ignore compiled output folder
+bin/
+
+# Ignore serialized data files
+*.ser
